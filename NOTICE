@@ -1,0 +1,46 @@
+GS System Analyzer
+Copyright (c) 2026 Iseoluwa Olowogoke. All Rights Reserved.
+
+Third-Party Software Notices
+============================
+
+This product bundles or redistributes the following third-party components:
+
+1. LibreHardwareMonitorLib (0.9.6)
+   License: Mozilla Public License 2.0 (MPL-2.0)
+   Source: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+
+2. PawnIO.Modules (embedded in LibreHardwareMonitorLib)
+   License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+   Source: https://github.com/namazso/PawnIO.Modules
+
+3. DiskInfoToolkit (1.1.2)
+   License: Mozilla Public License 2.0 (MPL-2.0)
+   Source: https://github.com/Blacktempel/DiskInfoToolkit
+
+4. RAMSPDToolkit-NDD (1.4.2)
+   License: Mozilla Public License 2.0 (MPL-2.0)
+   Source: https://github.com/Blacktempel/RAMSPDToolkit
+
+5. BlackSharp.Core (1.0.7)
+   License: Mozilla Public License 2.0 (MPL-2.0)
+   Source: https://github.com/Blacktempel/BlackSharp
+
+6. HidSharp (2.6.4)
+   Copyright (c) 2010-2025 James F. Bellinger
+   License: Apache License 2.0 (Apache-2.0)
+   Source: https://software.seekye.com/hidsharp
+
+7. Cronos (0.8.4)
+   License: MIT License
+   Source: https://github.com/HangfireIO/Cronos
+
+Optional Windows Beta Installer Redistribution
+----------------------------------------------
+
+8. PawnIO (PawnIO_setup.exe, unmodified official installer)
+   Website: https://pawnio.eu/
+   Releases: https://github.com/namazso/PawnIO.Setup
+   Notice: Proprietary freeware redistributed unmodified under the author's
+   terms. Installed on Windows only when the user explicitly opts in during
+   installer setup, and never uninstalled automatically by GS System Analyzer.
