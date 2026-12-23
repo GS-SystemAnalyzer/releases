@@ -1,3 +1,7 @@
+<p>
+  <img src="./logo-radar.svg" alt="GS System Analyzer" width="84" height="84" />
+</p>
+
 # GS System Analyzer — Official Binary Releases
 
 <p>
